@@ -163,6 +163,9 @@ Join the [SFXD Discord Community](https://discordapp.com/invite/JG4Bc4q)!
 -   [LWC Signals](https://github.com/leandrobrunner/lwc-signals)
 
     A lightweight reactive state management library for Salesforce Lightning Web Components.
+-   [salesforce-lwc-components](https://github.com/secretagent24dev/salesforce-lwc-components) (Secret Agent 24, [@secretagent24dev](https://github.com/secretagent24dev))
+
+    Reusable Lightning Web Components: an inline-edit table for any object, a file uploader and an accessible lookup, with secure Apex (validated object and field names, user mode) and 14 Jest tests.
 
 ---
 
